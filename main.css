@@ -7,4 +7,10 @@
   border: 1px solid #333;
   border-radius: 8px;
   background-color: #fff;
+  color: #333;
+  font-size: 16px;
+}
+
+.picker::-webkit-date-and-time-value {
+  text-align: left;
 }
